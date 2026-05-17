@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f8f8;
+}
+
+.hero-section {
+  padding: 100px 0;
+  background: #f2ece7;
+}
+
+.hero-section img {
+  max-height: 500px;
+  object-fit: cover;
+}
+
+.category-card {
+  transition: 0.3s;
+}
+
+.category-card:hover {
+  transform: translateY(-8px);
+}
+
+.product-card {
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.product-card img {
+  height: 250px;
+  object-fit: cover;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+}
+
+.newsletter {
+  background: white;
+}
+
+footer {
+  letter-spacing: 1px;
+}
